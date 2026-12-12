@@ -474,12 +474,11 @@ y_offset: ${dy.toFixed(3)}`;
 <span class="key">y_offset:</span> ${dy.toFixed(3)}`;
     $('copyBtn').disabled=false;
 
-    const xdir = dx>0?'left (−X)':(dx<0?'right (+X)':'centered in X');
-    const ydir = dy>0?'front (−Y)':(dy<0?'back (+Y)':'centered in Y');
+    const xdir = dx>0?'+X':(dx<0?'−X':'centered on X');
+    const ydir = dy>0?'+Y':(dy<0?'−Y':'centered on Y');
     $('signNote').innerHTML =
-      `These signs follow Klipper's convention. With this result the probe sits to the `+
-      `<b>${xdir}</b> and <b>${ydir}</b> of the nozzle. `+
-      `If a fresh mesh looks mirrored, flip a sign and re-test.`;
+      `Probe position relative to the nozzle: <b>${xdir}</b>, <b>${ydir}</b>. `+
+      `If that doesn't match your printer's axes, re-check both samples.`;
   }
 
   /* ---------- copy ---------- */
