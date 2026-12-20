@@ -2,7 +2,7 @@
 
 A tiny, single-file web tool that measures the **XY offset between your nozzle and an inductive bed probe** using any webcam — no toolchanger, no extra electronics, no install. Point a camera up at the toolhead, line each one up on the on-screen reticle, read the machine coordinates off your printer, and the tool spits out a ready-to-paste Klipper `[probe]` block.
 
-![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 > Inspired by the camera-assisted alignment idea behind toolchanger calibration tools, but aimed at the much more common job: finding `x_offset` / `y_offset` for a bed probe.
 
@@ -72,4 +72,4 @@ Issues and PRs welcome. It's intentionally a single file with no build step — 
 
 ## License
 
-[MIT](LICENSE) © 2026 CephalonShade
+[MITNC-1.0](LICENSE) © 2026 CephalonShade
